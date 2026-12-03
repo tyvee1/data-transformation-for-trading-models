@@ -1,0 +1,6 @@
+# Versions this notebook was run with (Python 3.13). Any recent pandas 3, matplotlib and seaborn should work.
+pandas==3.1.2
+numpy==2.5.5
+matplotlib==3.11.2
+seaborn==0.13.2
+jupyter
